@@ -2,7 +2,7 @@
 
 function makeArray(firstArray, secondArray, maxLength) {
   const totalMakeArray = firstArray.concat(secondArray);
-  if (totalMakeArray.langth <= maxLength) {
+  if (totalMakeArray.length <= maxLength) {
     return totalMakeArray;
   } else {
     return totalMakeArray.slice(0, maxLength);
